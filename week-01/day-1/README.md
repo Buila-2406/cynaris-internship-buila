@@ -8,9 +8,7 @@ Retrieve and filter data using SELECT, WHERE and comparison operators.
 - `q10_no_discount.csv`: result of query 10, orders with no discount recorded
 
 ## Concepts practised
-- Comparison operators
-- AND, OR, NOT
-- LIKE, IN, BETWEEN, IS NULL
+Comparison operators, AND, OR, NOT, LIKE, IN, BETWEEN, IS NULL
 
 ## What I learned
 - SQL processes FROM first, then WHERE, then SELECT.
@@ -18,10 +16,4 @@ Retrieve and filter data using SELECT, WHERE and comparison operators.
 - `NULL` is checked with `IS NULL`, not `= NULL`.
 
 ## Output
-(screenshots/output.png)
-
-# Week 1: SQL Fundamentals
-
-| Day | Topic |
-|-----|-------|
-| [1](day-1/) | SELECT, FROM, WHERE |
+![Query output](screenshots/output.png)
