@@ -1,0 +1,6 @@
+order_id,order_date,customer,city,product,quantity,unit_price,discount_pct
+2,2026-01-12,Sunrise Academy,Mysuru,Trouser,80,520,
+3,2026-02-02,City Hospital,Bengaluru,Apron,40,300,
+6,2026-03-21,Metro Security,Hubballi,Shirt,50,380,
+9,2026-05-14,City Hospital,Bengaluru,Coat,25,900,
+12,2026-06-19,Metro Security,Hubballi,Trouser,45,540,
