@@ -16,3 +16,6 @@ Combine data from related tables using joins.
 - INNER JOIN keeps only matching rows, while LEFT JOIN keeps every row of the left table.
 - Rows repeat when one row matches many, so total the many side before joining.
 - A self-join uses two aliases for the same table.
+
+## Output
+![Query output](screenshots/output.png)
