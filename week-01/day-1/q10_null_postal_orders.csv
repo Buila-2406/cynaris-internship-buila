@@ -1,0 +1,12 @@
+row_id,order_id,order_date_iso,customer_name,city,state,postal_code,region,sales,profit
+5275,CA-2016-162887,2016-11-07,Stewart Visinsky,Burlington,Vermont,,East,715.2,178.8
+9742,CA-2016-117086,2016-11-08,Quincy Jones,Burlington,Vermont,,East,4404.9,1013.127
+9147,US-2017-165505,2017-01-23,Claudia Bergmann,Burlington,Vermont,,East,99.98,42.9914
+9148,US-2017-165505,2017-01-23,Claudia Bergmann,Burlington,Vermont,,East,8.04,2.7336
+9149,US-2017-165505,2017-01-23,Claudia Bergmann,Burlington,Vermont,,East,1564.29,406.7154
+8799,US-2017-150140,2017-04-06,Valerie Mitchum,Burlington,Vermont,,East,1294.75,336.635
+9387,US-2018-127292,2018-01-19,Raymond Messe,Burlington,Vermont,,East,79.92,37.5624
+9388,US-2018-127292,2018-01-19,Raymond Messe,Burlington,Vermont,,East,12.28,5.7716
+9389,US-2018-127292,2018-01-19,Raymond Messe,Burlington,Vermont,,East,542.94,152.0232
+9390,US-2018-127292,2018-01-19,Raymond Messe,Burlington,Vermont,,East,2.04,0.9588
+2235,CA-2018-104066,2018-12-05,Quincy Jones,Burlington,Vermont,,East,205.03,67.6599
